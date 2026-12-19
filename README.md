@@ -9,11 +9,15 @@ An analysis of 3,000 cybersecurity incidents (2015-2024) to explore which attack
 - How did incident counts change over time?
 
 ## Data
-Kaggle: "Global Cybersecurity Threats (2015-2024)" (CSV, 3,000 rows, 10 columns). No missing values. The data appears synthetic (very even distributions), so findings describe this dataset only, not real-world trends.
+Kaggle: [Global Cybersecurity Threats (2015-2024)](https://www.kaggle.com/datasets/atharvasoundankar/global-cybersecurity-threats-2015-2024)
+
 
 ## Tools
-Google Sheets (UNIQUE, SUMIF, AVERAGEIF, COUNTIF) and Google Data Studio.
+Google Sheets (UNIQUE, SUMIF, AVERAGEIF, COUNTIF) and Google Data Studio
 
+## Live Dashboard
+
+[View the interactive Dashboard]( https://datastudio.google.com/reporting/3aec95c1-4ad3-494c-9b71-e7846913491f)
 ## Key Findings
 - DDoS had the highest total loss (about $13.2B), SQL Injection the lowest (about $10.8B).
 - IT was the most affected industry (about $12.2B), Retail the least (about $9.5B).
@@ -21,4 +25,5 @@ Google Sheets (UNIQUE, SUMIF, AVERAGEIF, COUNTIF) and Google Data Studio.
 - Incidents stayed roughly flat each year, with no clear trend.
 
 ## Dashboard
-![Dashboard](dashboard.png)
+
+![Dashboard](Global%20Cybersecurity%20Threats%20Dashboard.png)
